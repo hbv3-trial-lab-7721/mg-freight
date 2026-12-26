@@ -4,3 +4,4 @@ queue_rules:
   - name: default
     batch_size: 2
     batch_max_wait_time: 5 s
+    queue_branch_prefix: release/

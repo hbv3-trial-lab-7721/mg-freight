@@ -1,0 +1,2 @@
+# mg-freight
+lab: freight
